@@ -424,5 +424,50 @@ h3 {
   font-size: 0.875rem;
 }
 
+#schede-sedi > article {
+  padding: 1rem 0;
+  border-bottom: 2px solid #b7a36a;
+}
+
+#schede-sedi > article:last-child {
+  border-bottom: 0;
+}
+
+#schede-sedi > article h3,
+#schede-sedi > article h4,
+#schede-sedi > article p,
+#schede-sedi > article ul {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+
+#schede-sedi > article ul {
+  padding-left: 1.2rem;
+}
+
+#schede-sedi > article li {
+  margin-bottom: 0.2rem;
+}
+
+#schede-sedi > article h4 {
+  margin-top: 0.8rem;
+}
+
+#schede-sedi > article {
+  border-bottom-color: #000000;
+}
+
+.section-status {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #000000;
+  line-height: 1.4;
+}
+
+.section-status:empty {
+  display: none;
+}
+
 
 /* Qui aggiungeremo la media query durante la demo. */
