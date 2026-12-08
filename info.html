@@ -10,6 +10,7 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"></script>
 
 </head>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.min.js"></script>
@@ -257,6 +258,16 @@
 
   caricaMeteo();
 </script>
+<script>
+  const SUPABASE_URL = "https://sewidthohndghtpslbra.supabase.co";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_qEmc2y-8x56UiwsJ3jAsxg_wFJFN0D1";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+</script>
+
 
 </body>
 </html>
